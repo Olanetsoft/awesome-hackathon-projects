@@ -9,11 +9,11 @@
 
 > A curated directory of real hackathon projects built by developers around the world — featuring open-source repositories, Devpost submissions, and build write-ups to spark inspiration for your next hackathon.
 
-Browse **94 projects** across **8 categories**, or [submit your own hackathon project](CONTRIBUTING.md).
+Browse **95 projects** across **8 categories**, or [submit your own hackathon project](CONTRIBUTING.md).
 
 ## Contents
 
-- [AI, Machine Learning & Data](#ai-machine-learning--data) (6)
+- [AI, Machine Learning & Data](#ai-machine-learning--data) (7)
 - [Developer Tools, CLIs & Extensions](#developer-tools-clis--extensions) (25)
 - [Productivity, Habits & Wellness](#productivity-habits--wellness) (17)
 - [Education, Quizzes & Learning](#education-quizzes--learning) (11)
@@ -37,6 +37,7 @@ Browse **94 projects** across **8 categories**, or [submit your own hackathon pr
 | [Making Ski Trips Safer](https://jmh.hashnode.dev/making-ski-trips-safer-with-real-time-data) | Making ski trips safer using real-time data. | [Jake Harper](https://hashnode.com/@jmh) |
 | [Nuggets (Text Summarizer)](https://manan.hashnode.dev/nuggets-text-summary) | Text summarization browser extension and web app. | [Manan Gouhari](https://github.com/manangouhari) |
 | [Princess Finder](https://blog.greenroots.info/princess-finder-using-react-ml5js-and-teachable-machine-learning) | Princess Finder built with React, ml5.js, and Teachable Machine. | [Tapas Adhikary](https://github.com/atapas) |
+| [StoryRoute](https://github.com/samirasadov28-code/storyroute) | An AI-powered GPS audio tour app that narrates stories about nearby landmarks as you explore. | [samirasadov28-code](https://github.com/samirasadov28-code) |
 
 ## Developer Tools, CLIs & Extensions
 
